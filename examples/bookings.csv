@@ -1,0 +1,8 @@
+booking_id,room,hours
+B01,"Ceramics, East",2
+B02,North Room,3
+B02,South Room,6
+B03,Reading Room
+B04,Reading Room,2.5
+B05,North Room,5,surplus
+B03,Reading Room,4

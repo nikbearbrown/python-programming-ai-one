@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="280" viewBox="0 0 680 280" role="img" aria-labelledby="title desc">
+<title id="title">Validate a booking before adding its ID</title><desc id="desc">Three fields and policy values are checked first. A valid row with a fresh ID is accepted. Invalid rows and duplicates are recorded as diagnostics.</desc>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#31506b"/></marker></defs>
+<rect width="680" height="280" fill="#fff"/>
+<text x="25" y="30" fill="#142435" font-family="sans-serif" font-size="23">A bad row does not claim a booking ID</text>
+<g fill="#eef6fb" stroke="#31506b" stroke-width="2"><rect x="22" y="75" width="175" height="58" rx="7"/><rect x="252" y="75" width="166" height="58" rx="7"/><rect x="491" y="75" width="162" height="58" rx="7"/></g>
+<g fill="#fff5ef" stroke="#853b26" stroke-width="2"><rect x="22" y="199" width="175" height="48" rx="7"/><rect x="252" y="199" width="166" height="48" rx="7"/></g>
+<g stroke="#31506b" stroke-width="2" marker-end="url(#tip)"><path d="M198 104H250"/><path d="M419 104H489"/><path d="M109 135V197"/><path d="M335 135V197"/></g>
+<g fill="#142435" text-anchor="middle" font-family="sans-serif" font-size="16"><text x="109" y="100">Validate shape</text><text x="109" y="120">and values</text><text x="335" y="110">ID new?</text><text x="572" y="100">Accept row;</text><text x="572" y="120">remember ID</text><text x="109" y="228">Report invalid row</text><text x="335" y="228">Report duplicate</text></g>
+<g fill="#31506b" font-family="sans-serif" font-size="13"><text x="205" y="92">valid</text><text x="438" y="92">yes</text><text x="118" y="167">invalid</text><text x="344" y="167">no</text></g>
+</svg>
